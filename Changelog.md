@@ -1,3 +1,18 @@
+### Version 3.4.1
+**Bug Fixes:**
+- [#---] Some language files were missing some commas in the array. Added html entities for certain characters.
+- [#075] German and French language files were missing some commas in the array.
+- [#075] German language file had 9 missing strings.
+- [#074] Fixed issues with post count in categories: casting of XMLobjects to string, a few missing punctuation marks, updated en_US language file to add Categories to Archvie Post Count string.
+- [#074] Fixed 'illegal offset' warning in `show_blog_category()` function. XMLoject is now cast properly as a string to use as array ofset. This prevented `show_blog_categories()` from being able to count the posts.
+- [#076] Fixed language string concatenated use for 'Manage Custom Fields'.
+- [#077] Fixed incorrect language string references for the RSS Auto-Importer Settings page.
+- [#079] Fixed some issues with the CustomFields Manager. Also added a sidebar button so that CFM could actually be used.
+- [#080] Much better handling of date format internationalisation.
+
+**Front End UI Improvements**
+- [#074] Properly implemented post counts in categories. This was incomplete in the previous release. Rebuilt methods to make it more robust than originally planned.
+
 ### Version 3.4.0
 **Bug Fixes:**
 - [#058] Variable `$p['thumbnail']` needed to be casted correctly because it was returning a `SimpleXMLObject` even when empty. This caused an `IF` statement in the layout operate incorrectly.
