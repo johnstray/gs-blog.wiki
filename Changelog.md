@@ -1,3 +1,22 @@
+### Version 3.4.2 (Beta)
+**Back End (Admin) Changes:**
+- [#088] Added paging of posts list on Post Management page. Qty per page is determined by "# posts per page" blog setting.
+- [#088] Implemented Column width limiting on Post Management page; Prevents line-wrapping, making things a bit neater.
+- [#088] Removed redundant "Custom Fields" button on Post Management page.
+- [#087] Moved RSS Feed Title and Description to the correct settings page. Cleaned up layout of Main Settings page.
+- [#088] Post searching feature now available on Post Management page.
+- [#064] Sorted out the Spanish es_ES language file. Some translations may be incomplete or incorrect.
+
+**Bug Fixes:**
+- [#074] Missed part of this fix... Whoops...
+
+**Front End UI Improvements:**
+- [#083] Category and Date are now links to their relevant category or archive page when showing a post or in a list.
+- [#081] All list sections (categories, archives, tags, search) now include layout-listBefore and layout-listAfter files.
+
+**Code Changes:**
+- [#080] Even better date internationalisation on both the front end and the backend. Creating/editing a post will now accept any date format supported by `strtotime()`, including "today".
+
 ### Version 3.4.1
 **Bug Fixes:**
 - [#---] Some language files were missing some commas in the array. Added html entities for certain characters.
