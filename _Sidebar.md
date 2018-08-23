@@ -1,8 +1,9 @@
-Home
-Available Functions
-Configuring Settings
-Custom Fields
-Installation & Requirements
-Layout Templates
-Managing Posts
-RSS Auto Importer
+- [Home](https://github.com/johnstray/gs-blog/wiki)
+-----
+- [Installation & Requirements](Installation-&-Requirements)
+- [Managing Posts](Managing-Posts)
+- [Configuring Settings](Configuring-Settings)
+- [Custom Fields](Custom-Fields)
+- [RSS Auto Importer](RSS-Auto-Importer)
+- [Layout Templates](Layout-Templates)
+- [Available Functions](Available-Functions)
