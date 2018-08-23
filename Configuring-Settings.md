@@ -3,3 +3,5 @@
 ## SEO Settings
 
 ## RSS Auto-Importer
+
+## Checking for Updates
