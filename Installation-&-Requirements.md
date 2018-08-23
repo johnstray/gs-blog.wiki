@@ -1,4 +1,4 @@
-Requirements
+## Requirements
 - GetSimple CMS v3.1 - v3.3
 
 ## Installing the Plugin
