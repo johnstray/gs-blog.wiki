@@ -1,2 +1,2 @@
 <p align="center">GetSimple Blog Plugin © 2014 - 2018 John Stray - Licenced under GNU GPLv3<br />
-<sup>If you like this plugin or have found it useful, please consider a Donation [at](https://paypal.me/JohnStray)</sup></p>
+<sup>If you like this plugin or have found it useful, please consider a Donation at https://paypal.me/JohnStray</sup></p>
