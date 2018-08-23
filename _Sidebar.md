@@ -1,4 +1,4 @@
-GS Blog Wiki Menu
+Wiki Menu
 -----
 - [Home](https://github.com/johnstray/gs-blog/wiki)</u>
 - [Installation & Requirements](Installation-&-Requirements)
